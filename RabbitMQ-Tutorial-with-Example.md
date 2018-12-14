@@ -90,7 +90,7 @@ The project directory structure for your reference - Diagram here
     </dependencies>
 </project>
 ```
-##. Create EmitLog
+## 4. Create EmitLog
 In this example, the Publisher program, which emits log messages.Note that we are using "pub-sub-queue" queue name. Here goes the code for EmitLog.java program:
 ```java
 package net.javaguides.rabbitmq.pubsub;
@@ -121,7 +121,7 @@ public class EmitLog {
 As you see, after establishing the connection we declared the exchange. This step is necessary as publishing to a non-existing exchange is forbidden.
 
 
-## Create ReceiveLogs
+## 5. Create ReceiveLogs
 This program receives logs consumes logs from the queue. Here is the complete code:
 ```java
 package net.javaguides.rabbitmq.pubsub;
@@ -160,7 +160,7 @@ public class ReceiveLogs {
     }
 }
 ```
-## Running Programs
+## 6. Running Programs
 First run ReceiveLogs class and which waits for messages from queue. 
 diagram here
 
