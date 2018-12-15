@@ -1,3 +1,5 @@
+In this article, we will look into what is RabbitMQ, how it works and then we will demonstrate how to use RabbitMQ with HelloWorld example.
+
 RabbitMQ is an open source message broker software. It accepts messages from producers and delivers them to consumers. It acts like a middleman which can be used to reduce loads and delivery times taken by web application servers.
 
 ## How RabbitMQ works?
@@ -23,26 +25,9 @@ The exchanges agents that are responsible for routing the messages to different 
 
 diagram here
 
-The message will be picked up and consumed from the queue; this is called ‘Consuming’. In this way, if in any case we have one queue the exchange won’t make much difference.
+The message will be picked up and consumed from the queue; this is called ‘Consuming’. In this way, if in any case, we have one queue the exchange won’t make much difference.
 
-### Multiple Queues
-By having a more complex application we would have multiple queues. So the messages will send it in the multiple queues.
-
-diagram here
-
-Sending messages to multiple queues exchange is connected to the queues by the binding and the routing key. A Binding is a “link” that you set up to connect a queue to an exchange. The Routing key is a message attribute. The exchange might look at this key when deciding how to route the message to queues (depending on exchange type).
-
-* The producer publishes a message to the exchange and identifies the routing key.
-* The exchange receives the message and is now responsible for the routing of the message.
-* A binding has to be set up between the queue and the exchange. In this case, we have bindings to three different queues from the exchange. The exchange routes the message into the queues.
-* The messages stay in the queue until they are handled by a consumer.
-* The consumer handles the message.
-
-### Exchange Types
-* Direct: A direct exchange delivers messages to queues based on a message routing key.
-* Fanout: A fanout exchange routes messages to all of the queues that are bound to it.
-* Topic: The topic exchange does a wildcard match between the routing key and the routing pattern specified in the binding.
-* Headers: Headers exchanges use the message header attributes for routing.
+Learn more in detail about RabbitMQ at http://www.javaguides.net/2018/12/how-rabbitmq-works-and-rabbitmq-core-concepts.html
 
 ## RabbitMQ Java HelloWorld Example
 In this simple HelloWorld example, We will create a Sender Class which sends messages to a queue and we will create a Reciever to picks the messages from a queue and consume it.
