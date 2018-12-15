@@ -1,0 +1,1 @@
+http://previous.rabbitmq.com/v3_6_x/api-guide.html#connecting
